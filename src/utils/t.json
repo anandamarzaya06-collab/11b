@@ -1,0 +1,153 @@
+[
+    {
+      "id": 1,
+      "firstname": "Renchinhorloo",
+      "email": "123456789.com",
+      "job": "Math teacher",
+      "alive": true,
+      "country": "MGL",
+      "countryImage": "https://flagcdn.com/w80/mn.png",
+      "password": "Zo!1026",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg",
+      "items": [
+        { "id": 101, "name": "Keyboard" },
+        { "id": 102, "name": "Phone" }
+      ]
+      
+    },
+    {
+      "id": 2,
+      "firstname": "Chantsalnym",
+      "email": "a@example.com",
+      "job": "Science teacher",
+      "alive": true,
+      "country": "MGL",
+      "countryImage": "https://flagcdn.com/w80/mn.png",
+      "password": "Zo!1026",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg",
+      "items": [
+        { "id": 103, "name": "Notebook" },
+        { "id": 104, "name": "Pen" }
+      ]
+    },
+    {
+      "id": 3,
+      "firstname": "Azjargal",
+      "email": "b@example.com",
+      "job": "History teacher",
+      "alive": true,
+      "country": "MGL",
+      "countryImage": "https://flagcdn.com/w80/mn.png",
+      "password": "Zo!1026",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg",
+      "items": [
+        { "id": 105, "name": "Tablet" },
+        { "id": 106, "name": "Charger" }
+      ]
+    },
+    {
+      "id": 4,
+      "firstname": "Lhagvajargal",
+      "email": "c@example.com",
+      "job": "English teacher",
+      "alive": true,
+      "country": "MGL",
+      "countryImage": "https://flagcdn.com/w80/mn.png",
+      "password": "Zo!1026",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg",
+      "items": [
+        { "id": 107, "name": "Laptop" },
+        { "id": 108, "name": "Mouse" }
+      ]
+    },
+    {
+      "id": 5,
+      "firstname": "Dul",
+      "email": "ee@example.com",
+      "job": "English teacher",
+      "alive": true,
+      "country": "MGL",
+      "countryImage": "https://flagcdn.com/w80/mn.png",
+      "password": "Zo!1026",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg",
+      "items": [
+        { "id": 109, "name": "Guitar" },
+        { "id": 110, "name": "Microphone" }
+      ]
+    },
+    {
+      "id": 6,
+      "firstname": "Barhasbold",
+      "email": "gh@example.com",
+      "job": "Design teacher",
+      "alive": true,
+      "country": "MGL",
+      "countryImage": "https://flagcdn.com/w80/mn.png",
+      "password": "Zo!1026",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg",
+      "items": [
+        { "id": 111, "name": "Brush" },
+        { "id": 112, "name": "Canvas" }
+      ]
+    },
+    {
+      "id": 7,
+      "firstname": "Temuujin",
+      "email": "naran@example.com",
+      "job": "Frond end teacher",
+      "alive": true,
+      "country": "MGL",
+      "countryImage": "https://flagcdn.com/w80/mn.png",
+      "password": "Zo!1026",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg",
+      "items": [
+        { "id": 113, "name": "Basketball" },
+        { "id": 114, "name": "Whistle" }
+      ]
+    },
+    {
+      "id": 8,
+      "firstname": "Azaa",
+      "email": "bolor@example.com",
+      "job": "Python teacher",
+      "alive": true,
+      "country": "MGL",
+      "countryImage": "https://flagcdn.com/w80/mn.png",
+      "password": "Zo!1026",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg",
+      "items": [
+        { "id": 115, "name": "Monitor" },
+        { "id": 116, "name": "Keyboard" }
+      ]
+    },
+    {
+      "id": 9,
+      "firstname": "Javzandulam",
+      "email": "sa@example.com",
+      "job": "mongolian teacher",
+      "alive": true,
+      "country": "MGL",
+      "countryImage": "https://flagcdn.com/w80/mn.png",
+      "password": "Zo!1026",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg",
+      "items": [
+        { "id": 117, "name": "Microscope" },
+        { "id": 118, "name": "Slides" }
+      ]
+    },
+    {
+      "id": 10,
+      "firstname": "Bathishig",
+      "email": "n@example.com",
+      "job": "Chemistry teacher",
+      "alive": true,
+      "country": "MGL",
+      "countryImage": "https://flagcdn.com/w80/mn.png",
+      "password": "Zo!1026",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg",
+      "items": [
+        { "id": 119, "name": "Beaker" },
+        { "id": 120, "name": "Test Tube" }
+      ]
+    }
+  ]
