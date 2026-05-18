@@ -21,7 +21,7 @@ export default function Home() {
   );
 
   return (
-    <div className="bg-gray-100 p-8">
+    <div className="bg-black p-8">
       {/* ── STUDENT LIST ── */}
       <h1 className="text-4xl font-bold mb-8 text-center text-gray-900">
         Student List
